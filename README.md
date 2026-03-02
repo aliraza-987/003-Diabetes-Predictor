@@ -10,9 +10,9 @@ A machine learning project that predicts whether a patient is at risk of diabete
 ## 📊 Results
 | Model | Accuracy |
 |-------|----------|
-| Logistic Regression | - |
-| Random Forest | - |
-| SVM | - |
+| Logistic Regression | 75.32% ✅ (Best) |
+| Random Forest | 72.08% |
+| SVM | 73.38% |
 
 ## 🛠️ Libraries Used
 - pandas, numpy - for data handling
